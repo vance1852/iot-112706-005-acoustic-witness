@@ -8,7 +8,7 @@
         "joint-west"
       ],
       "ring": 128,
-      "min_running": 60,
+      "min_running": 88,
       "reference_range": [
         -6,
         4

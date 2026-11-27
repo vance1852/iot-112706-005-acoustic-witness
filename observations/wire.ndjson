@@ -15,4 +15,4 @@
 {"cursor": 15, "at": 155, "source": "crew", "kind": "review", "fields": {"ref": "req7", "place": "joint-east", "state": "accepted"}}
 {"cursor": 16, "at": 157, "source": "crew", "kind": "review", "fields": {"ref": "req8", "place": "joint-west", "state": "cancelled"}}
 {"cursor": 17, "at": 168, "source": "x3", "kind": "ring", "fields": {"node": "x3", "boot": "Z9", "resident": [0, 19], "held": []}}
-{"cursor": 18, "at": 176, "source": "x1", "kind": "ring", "fields": {"node": "x1", "boot": "X", "resident": [100, 176], "held": [[111, 125]]}}
+{"cursor": 18, "at": 176, "source": "x1", "kind": "ring", "fields": {"node": "x1", "boot": "X", "resident": [88, 176], "held": [[111, 125]]}}
