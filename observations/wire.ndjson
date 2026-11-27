@@ -1,0 +1,18 @@
+{"cursor": 1, "at": 98, "source": "x1", "kind": "ring", "fields": {"node": "x1", "boot": "X", "resident": [12, 98], "held": []}}
+{"cursor": 2, "at": 101, "source": "x2", "kind": "ring", "fields": {"node": "x2", "boot": "Y", "resident": [30, 99], "held": []}}
+{"cursor": 3, "at": 104, "source": "x1", "kind": "trigger", "fields": {"node": "x1", "boot": "X", "tick": 98, "class": "impact", "places": ["joint-east", "joint-west"], "frame": "x98"}}
+{"cursor": 4, "at": 106, "source": "x2", "kind": "trigger", "fields": {"node": "x2", "boot": "Y", "tick": 94, "class": "impact", "places": ["joint-east"], "frame": "y94"}}
+{"cursor": 5, "at": 111, "source": "x4", "kind": "trigger", "fields": {"node": "x4", "boot": "W", "tick": 101, "class": "impact", "places": ["joint-east"], "frame": "w101"}}
+{"cursor": 6, "at": 118, "source": "x1", "kind": "trigger", "fields": {"node": "x1", "boot": "X", "tick": 115, "class": "routine", "places": ["joint-west"], "frame": "x115"}}
+{"cursor": 7, "at": 128, "source": "x3", "kind": "trigger", "fields": {"node": "x3", "boot": "Z", "tick": 123, "class": "routine", "places": ["joint-west"], "frame": "z123"}}
+{"cursor": 8, "at": 129, "source": "x1", "kind": "receipt", "fields": {"node": "x1", "ref": "hold-a", "stage": "received", "boot": "X", "range": [83, 121]}}
+{"cursor": 9, "at": 130, "source": "crew", "kind": "review", "fields": {"ref": "req7", "place": "joint-east", "state": "opened"}}
+{"cursor": 10, "at": 135, "source": "crew", "kind": "review", "fields": {"ref": "req8", "place": "joint-west", "state": "opened"}}
+{"cursor": 11, "at": 137, "source": "x1", "kind": "ring", "fields": {"node": "x1", "boot": "X", "resident": [83, 137], "held": [[83, 118]]}}
+{"cursor": 12, "at": 143, "source": "x2", "kind": "receipt", "fields": {"node": "x2", "ref": "hold-b", "stage": "held", "boot": "Y", "range": [79, 117]}}
+{"cursor": 13, "at": 146, "source": "x1", "kind": "clip", "fields": {"node": "x1", "boot": "X", "range": [83, 121], "values": [-15, 2, -12, 5, -9, 8, -6, 11, -3, 14, 0, -14, 3, -11, 6, -8, 9, -5, 12, -2, 15, 1, -13, 4, -10, 7, -7, 10, -4, 13, -1, -15, 2, -12, 5, -9, 8, -6]}}
+{"cursor": 14, "at": 150, "source": "x2", "kind": "clip", "fields": {"node": "x2", "boot": "Y", "range": [79, 117], "values": [-18, 1, -17, 2, -16, 3, -15, 4, -14, 5, -13, 6, -12, 7, -11, 8, -10, 9, -9, 10, -8, 11, -7, 12, -6, 13, -5, 14, -4, 15, -3, 16, -2, 17, -1, 18, 0, -18]}}
+{"cursor": 15, "at": 155, "source": "crew", "kind": "review", "fields": {"ref": "req7", "place": "joint-east", "state": "accepted"}}
+{"cursor": 16, "at": 157, "source": "crew", "kind": "review", "fields": {"ref": "req8", "place": "joint-west", "state": "cancelled"}}
+{"cursor": 17, "at": 168, "source": "x3", "kind": "ring", "fields": {"node": "x3", "boot": "Z9", "resident": [0, 19], "held": []}}
+{"cursor": 18, "at": 176, "source": "x1", "kind": "ring", "fields": {"node": "x1", "boot": "X", "resident": [100, 176], "held": [[111, 125]]}}

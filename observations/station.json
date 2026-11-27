@@ -1,0 +1,69 @@
+{
+  "id": "span-bridge-t2",
+  "nodes": {
+    "x1": {
+      "mount": "M1",
+      "heard_from": [
+        "joint-east",
+        "joint-west"
+      ],
+      "ring": 128,
+      "min_running": 60,
+      "reference_range": [
+        -6,
+        4
+      ]
+    },
+    "x2": {
+      "mount": "M2",
+      "heard_from": [
+        "joint-east"
+      ],
+      "ring": 104,
+      "min_running": 52,
+      "reference_range": [
+        3,
+        12
+      ]
+    },
+    "x3": {
+      "mount": "M3",
+      "heard_from": [
+        "joint-west"
+      ],
+      "ring": 132,
+      "min_running": 65,
+      "reference_range": [
+        -8,
+        1
+      ]
+    },
+    "x4": {
+      "mount": "M1",
+      "heard_from": [
+        "joint-east"
+      ],
+      "ring": 100,
+      "min_running": 50,
+      "reference_range": [
+        -2,
+        7
+      ]
+    }
+  },
+  "review_rules": {
+    "impact": {
+      "severity": 2,
+      "before": 15,
+      "after": 23,
+      "min_mounts": 2
+    },
+    "routine": {
+      "severity": 1,
+      "before": 9,
+      "after": 10,
+      "min_mounts": 2
+    }
+  },
+  "max_propagation_ms": 14
+}
